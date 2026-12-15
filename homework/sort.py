@@ -4,8 +4,22 @@ def sort_numbers(a: list[any]):  # type: ignore
     Args:
         a (list[any]): The array to be sorted in-place.
     """
-    pass
+    return sorted(a)
 
+
+def insertion_sort(a: list[any]):  # type: ignore
+    N = len(a)
+
+    for i in range(0, N - 1):
+        key = a[i + 1]
+        j = i
+        while j >= 0 and a[j] > key:
+            a[j + 1] = a[j]
+            j -= 1
+
+        a[j + 1] = key
+
+# Time complexity: O(N ^ 2)
 # DON'T EDIT BELOW THIS LINE
 
 
